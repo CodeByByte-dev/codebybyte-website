@@ -61,20 +61,20 @@ const Projects = () => {
   // Category icons mapping (keep original category IDs from data)
   const categoryIcons = {
     All: Target,
-    'Web Apps': Globe,
-    'Mobile Apps': Smartphone,
+    Projects: Briefcase,
+    Products: Layers,
     'SaaS Platforms': Cloud,
-    'Full Stack': Layers,
+    'Mobile Apps': Smartphone,
   }
 
   // Translate category labels without changing category IDs used for filtering
   const categoryLabelMap = useMemo(
     () => ({
       All: t('projects.categories.all'),
-      'Web Apps': t('projects.categories.web'),
-      'Mobile Apps': t('projects.categories.mobile'),
+      Projects: t('projects.categories.projects'),
+      Products: t('projects.categories.products'),
       'SaaS Platforms': t('projects.categories.saas'),
-      'Full Stack': t('projects.categories.fullstack'),
+      'Mobile Apps': t('projects.categories.mobile'),
     }),
     [t]
   )

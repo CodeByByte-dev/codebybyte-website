@@ -17,9 +17,9 @@
     "title": "Full-Stack Software Engineer",
     "tagline": "Building scalable SaaS platforms, real-time applications and modern full-stack systems.",
     "bio": {
-      "p1": "I am a full-stack developer focused on building real-world SaaS platforms, real-time messaging systems and scalable web applications.",
+      "p1": "I am a full-stack developer and founder of CodeByByte, focused on building real-world SaaS platforms, real-time messaging systems and scalable web applications.",
       "p2": "My experience includes modern frontend development with React/Next.js, backend APIs with Node.js and Express, real-time communication using Socket.IO and cross-platform mobile apps with Expo.",
-      "p3": "I enjoy transforming ideas into complete production-ready systems, from database modeling to UI and deployment."
+      "p3": "I enjoy transforming ideas into complete production-ready systems, from database modeling to UI development and deployment."
     }
   },
 
@@ -33,53 +33,58 @@
   "hero": {
     "basedIn": "Based in",
     "title": "Full-Stack Developer Portfolio",
-    "subtitle": "Building modern, scalable web applications with React, JavaScript, and cutting-edge technologies. Transforming ideas into exceptional digital experiences.",
+    "subtitle": "Full-Stack developer and founder of CodeByByte, building modern and scalable web applications with React, JavaScript, and cutting-edge technologies. Turning ideas into exceptional digital experiences.",
     "cta": "Get in Touch",
     "imageAlt": "Developer at Work",
     "scroll": "Scroll to About section"
   },
 
   "projects": {
-    "badge": "My Work",
-    "title": "Featured Projects",
-    "subtitle": "Showcasing my best work and achievements",
+    "badge": "Portfolio",
+    "title": "Projects & Products",
+    "subtitle": "A selection of applications, SaaS platforms and digital products I’ve built.",
     "prev": "Previous projects",
     "next": "Next projects",
     "dotsAria": "Go to slide {{index}}",
 
     "categories": {
       "all": "All",
-      "web": "Web Apps",
-      "mobile": "Mobile Apps",
+      "projects": "Projects",
+      "products": "Products",
       "saas": "SaaS Platforms",
-      "fullstack": "Full Stack"
+      "mobile": "Mobile Apps"
     },
 
     "items": {
-      "zyra": {
-        "title": "Zyra Messaging Platform",
-        "desc": "Complete real-time messaging platform with authentication, live chat, notifications and mobile support.",
-        "metrics": "Real-time chat + scalable architecture"
+      "medsync": {
+        "title": "MedSync - Under Development",
+        "desc": "A SaaS platform for medical management with smart scheduling, patient records, and automated appointment confirmations.",
+        "metrics": "Clinic management + appointment automation"
+      },
+      "chatscale": {
+        "title": "ChatScale - Under Development",
+        "desc": "A SaaS platform for managing leads and contacts with isolated environments per company, inspired by tools like Notion and HubSpot.",
+        "metrics": "Multi-tenant architecture with full data isolation"
       },
       "barberflow": {
-        "title": "BarberFlow",
-        "desc": "Scheduling SaaS for barber shops with admin dashboard, time management and WhatsApp integration.",
-        "metrics": "70% reduction in no-shows with automated confirmations"
+        "title": "BarberFlow - Under Development",
+        "desc": "A SaaS scheduling system for barbershops with an admin dashboard, service management, and automated WhatsApp confirmations.",
+        "metrics": "Appointment automation + client management"
       },
-      "beautytime": {
-        "title": "BeautyTime",
-        "desc": "Scheduling system for beauty salons with multiple professionals and custom services.",
-        "metrics": "Increased productivity in customer service"
+      "moveai": {
+        "title": "Move.ai - Under Development",
+        "desc": "An AI-powered workout management platform that creates and organizes personalized training routines, tracks progress, and helps optimize user performance.",
+        "metrics": "AI-powered workouts + progress tracking"
       },
-      "doutor": {
-        "title": "Doutor Agenda",
-        "desc": "Medical scheduling platform with patient control, appointment management and automated confirmations.",
-        "metrics": "Reduced missed appointments with reminders"
+      "ana_lawyer": {
+        "title": "Ana Rodrigues Lawyer - Under Development",
+        "desc": "A modern institutional website for lawyers with an SPA layout focused on professional online presence and client acquisition.",
+        "metrics": "Professional design + fast SPA experience"
       },
-      "whisper": {
-        "title": "Whisper Messaging Platform",
-        "desc": "Full real-time messaging app with secure authentication, scalable backend and cross-platform support.",
-        "metrics": "Real-time messaging + production-ready authentication"
+      "codebybyte": {
+        "title": "CodeByByte Website",
+        "desc": "The official CodeByByte website showcasing products, projects, and software development solutions.",
+        "metrics": "Professional portfolio + brand identity"
       }
     }
   },

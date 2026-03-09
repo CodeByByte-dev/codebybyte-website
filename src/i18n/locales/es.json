@@ -17,9 +17,9 @@
     "title": "Ingeniero de Software Full-Stack",
     "tagline": "Construyendo plataformas SaaS escalables, aplicaciones en tiempo real y sistemas full-stack modernos.",
     "bio": {
-      "p1": "Soy un desarrollador full-stack enfocado en crear plataformas SaaS reales, sistemas de mensajería en tiempo real y aplicaciones web escalables.",
+      "p1": "Soy un desarrollador full-stack y fundador de CodeByByte, enfocado en construir plataformas SaaS reales, sistemas de mensajería en tiempo real y aplicaciones web escalables.",
       "p2": "Mi experiencia incluye desarrollo frontend moderno con React/Next.js, APIs backend con Node.js y Express, comunicación en tiempo real con Socket.IO y aplicaciones móviles multiplataforma con Expo.",
-      "p3": "Disfruto transformar ideas en sistemas completos listos para producción, desde el modelado de bases de datos hasta la interfaz y el despliegue."
+      "p3": "Me gusta transformar ideas en sistemas completos listos para producción, desde el modelado de la base de datos hasta la interfaz y el despliegue."
     }
   },
 
@@ -33,53 +33,58 @@
   "hero": {
     "basedIn": "Ubicado en",
     "title": "Portafolio de Desarrollador Full-Stack",
-    "subtitle": "Construyendo aplicaciones web modernas y escalables con React, JavaScript y tecnologías de última generación. Transformando ideas en experiencias digitales excepcionales.",
+    "subtitle": "Desarrollador Full-Stack y fundador de CodeByByte, creando aplicaciones web modernas y escalables con React, JavaScript y tecnologías de vanguardia. Transformando ideas en experiencias digitales excepcionales.",
     "cta": "Contactar",
     "imageAlt": "Desarrollador trabajando",
     "scroll": "Ir a la sección Sobre mí"
   },
 
   "projects": {
-    "badge": "Mi Trabajo",
-    "title": "Proyectos Destacados",
-    "subtitle": "Mostrando mis mejores trabajos y logros",
+    "badge": "Portafolio",
+    "title": "Proyectos y Productos",
+    "subtitle": "Una selección de aplicaciones, plataformas SaaS y productos digitales que he desarrollado.",
     "prev": "Proyectos anteriores",
     "next": "Siguientes proyectos",
     "dotsAria": "Ir al slide {{index}}",
 
     "categories": {
       "all": "Todos",
-      "web": "Apps Web",
-      "mobile": "Apps móviles",
+      "projects": "Proyectos",
+      "products": "Productos",
       "saas": "Plataformas SaaS",
-      "fullstack": "Full Stack"
+      "mobile": "Apps Móviles"
     },
 
     "items": {
-      "zyra": {
-        "title": "Zyra Plataforma de Mensajería",
-        "desc": "Plataforma completa de mensajería en tiempo real con autenticación, chat en vivo, notificaciones y soporte móvil.",
-        "metrics": "Chat en tiempo real + arquitectura escalable"
+      "medsync": {
+        "title": "MedSync - En desarrollo",
+        "desc": "Una plataforma SaaS para gestión médica con programación inteligente, control de pacientes y confirmaciones automáticas de citas.",
+        "metrics": "Gestión de clínicas + automatización de citas"
+      },
+      "chatscale": {
+        "title": "ChatScale - En desarrollo",
+        "desc": "Una plataforma SaaS para gestionar leads y contactos con entornos aislados por empresa, inspirada en herramientas como Notion y HubSpot.",
+        "metrics": "Arquitectura multi-tenant con aislamiento completo de datos"
       },
       "barberflow": {
-        "title": "BarberFlow",
-        "desc": "SaaS de agendamiento para barberías con panel administrativo, gestión de horarios e integración con WhatsApp.",
-        "metrics": "70% de reducción en ausencias con confirmaciones automáticas"
+        "title": "BarberFlow - En desarrollo",
+        "desc": "Un sistema SaaS de agendamiento para barberías con panel administrativo, gestión de servicios y confirmaciones automáticas por WhatsApp.",
+        "metrics": "Automatización de citas + gestión de clientes"
       },
-      "beautytime": {
-        "title": "BeautyTime",
-        "desc": "Sistema de agendamiento para salones de belleza con múltiples profesionales y servicios personalizados.",
-        "metrics": "Incremento de productividad en la atención al cliente"
+      "moveai": {
+        "title": "Move.ai - En desarrollo",
+        "desc": "Una plataforma inteligente de gestión de entrenamientos con IA que crea y organiza rutinas personalizadas, monitorea el progreso y optimiza el rendimiento de los usuarios.",
+        "metrics": "Entrenamientos con IA + seguimiento del progreso"
       },
-      "doutor": {
-        "title": "Doutor Agenda",
-        "desc": "Plataforma médica de agendamiento con control de pacientes, gestión de citas y confirmaciones automáticas.",
-        "metrics": "Reducción de ausencias con recordatorios"
+      "ana_lawyer": {
+        "title": "Ana Rodrigues Lawyer - En desarrollo",
+        "desc": "Un sitio web institucional moderno para abogados con diseño SPA enfocado en presencia profesional en línea y captación de clientes.",
+        "metrics": "Diseño profesional + experiencia SPA rápida"
       },
-      "whisper": {
-        "title": "Whisper Plataforma de Mensajería",
-        "desc": "Aplicación completa de mensajería en tiempo real con autenticación segura, backend escalable y soporte multiplataforma.",
-        "metrics": "Mensajería en tiempo real + autenticación lista para producción"
+      "codebybyte": {
+        "title": "CodeByByte Website",
+        "desc": "El sitio web oficial de CodeByByte que presenta productos, proyectos y soluciones de desarrollo de software.",
+        "metrics": "Portafolio profesional + identidad de marca"
       }
     }
   },
