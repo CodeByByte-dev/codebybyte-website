@@ -62,8 +62,8 @@ export const projects = [
     image: '/images/projects/codebybyte.png',
     category: 'Projects',
     technologies: ['React', 'Tailwind', 'Vite', 'Framer Motion'],
-    demoUrl: 'https://github.com/CodeByByte-dev',
-    githubUrl: 'https://github.com/CodeByByte-dev',
+    demoUrl: 'https://codebybyte.com.br/',
+    githubUrl: 'https://github.com/CodeByByte-dev/codebybyte-website',
   },
 ]
 
